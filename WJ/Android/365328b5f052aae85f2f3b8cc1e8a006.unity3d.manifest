@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+CRC: 4114420154
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 74efd1a80094a86f4e3cf6afc66a4e36
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 52d1cf33f0ddacda9698410fe4959a8b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 74efd1a80094a86f4e3cf6afc66a4e36
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/RoleModelSet/RoleFaShi/Animtor/Girl_Rest2.fbx
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/c4ff8f1f191fcc405817f6ab87c3aa44.unity3d

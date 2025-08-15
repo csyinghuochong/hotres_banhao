@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 1437914795
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 08c000f5c2810f878c1bc1d5f8179d97
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 08c000f5c2810f878c1bc1d5f8179d97
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/GameEffect/All/IceEffect/Effects/Magic
+  Ice Vol.1/Materials/M_ice_0021.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1625e4db5fb11e43cbf5f0e67993b543.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d

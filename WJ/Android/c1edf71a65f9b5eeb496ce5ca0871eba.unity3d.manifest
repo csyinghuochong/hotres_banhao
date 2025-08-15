@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 3826962422
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 935662b60498c01ee1bcff16b5986787
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 935662b60498c01ee1bcff16b5986787
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Hovl Studio/Epic toon VFX 3/Materials/TwoSides34.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/22d60de80a967edde66189f229ef4f5a.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3e354fa3d0b4564b56a840fa85c516ea.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/86e17cc5ea77bef276a4fb8cdddf43c6.unity3d

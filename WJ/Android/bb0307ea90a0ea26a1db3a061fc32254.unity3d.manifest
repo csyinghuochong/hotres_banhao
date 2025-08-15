@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 186952638
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9494e996acfe42747f264fd471cdf58a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 9494e996acfe42747f264fd471cdf58a
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Other/Materials/obj_small_059_01.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/b3106b00cbb7722dcd8cacc78c924911.unity3d

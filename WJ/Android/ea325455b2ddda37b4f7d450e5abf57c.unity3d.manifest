@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 3682270600
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: cd2c08d67422ad5933bbccd79d8bdb2e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: cd2c08d67422ad5933bbccd79d8bdb2e
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/ArtResource/ArtEffects/Materials/TX_fangsheguang_00155.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ac4cf0f6610757ab4793e34929e41f3d.unity3d

@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 2276333732
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9e187e739de36caf7d7976935133b569
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 9e187e739de36caf7d7976935133b569
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Common/Materials/environment_common_xuedimuxiang_003_02.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3d10558041d666578d2532aec616e2cf.unity3d

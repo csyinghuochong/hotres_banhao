@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 1135255200
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e9d6661fdc67b6510935b293a1217894
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e9d6661fdc67b6510935b293a1217894
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect/EffectPackage/ArtData/B1/Effect/Animations/E3D-Skill-Direct-Front-Blue1.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/8f21cad46a67ab03ca5c71a36b2d085c.unity3d

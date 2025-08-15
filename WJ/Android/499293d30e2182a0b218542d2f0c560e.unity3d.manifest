@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 3845255932
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 80fab399f39bc4fa294575802d7d5263
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2d8df09e698f722ada1caa03d3413830
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 80fab399f39bc4fa294575802d7d5263
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Icon/PlayerIcon/5.png
+- Assets/Bundles/Icon/PlayerIcon/3.png
+- Assets/Bundles/Icon/PlayerIcon/4.png
+- Assets/Bundles/Icon/PlayerIcon/1.png
+- Assets/Bundles/Icon/PlayerIcon/2.png
+Dependencies: []

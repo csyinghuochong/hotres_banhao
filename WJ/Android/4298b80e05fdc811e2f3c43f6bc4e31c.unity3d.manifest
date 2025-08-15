@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+CRC: 3414130640
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 055bf2f129e9322637759779ef9a42d9
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 055bf2f129e9322637759779ef9a42d9
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/FarmCrops/Materials/M_RadishLeaf_01.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0388478aaedf02f7951c210a8140da3a.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1f44201202bcca304b3ae90cf2e02a21.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/4e97c1f0203d06c64116b99c7e1642c2.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5b5ce51b6e901376ce6f4c3be97e1663.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/d669739522fb750db1dddd5de126b05e.unity3d

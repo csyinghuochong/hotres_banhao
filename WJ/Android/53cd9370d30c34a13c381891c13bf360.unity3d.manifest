@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 563597708
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: bbb030aec47611abcf2e9f7f795c157f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: bbb030aec47611abcf2e9f7f795c157f
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/MonsterModel/Suriyun/MEGA Monsters Pack/TeruTeru/Animation/Teruteru.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/132df6e393f51790ec90814006677a40.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/9e31d3149bfd768a98f24867fb5e6a38.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a0f9f6c659f969ed979b6e41e7d610da.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a9652b4f6594110f9284f9becccebd1f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ca0a0d54e0cf339f7915c0344ffacd4b.unity3d

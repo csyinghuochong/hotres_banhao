@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 600656587
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: d55422ee14b2384f709a9054dfb4e585
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: d55422ee14b2384f709a9054dfb4e585
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect2/EffectPackage/ArtData/B1/Effect/Animations/E3D-Buff-Sphere-Blue2.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/4338977716dcceedd7a17de3bfe3ad43.unity3d

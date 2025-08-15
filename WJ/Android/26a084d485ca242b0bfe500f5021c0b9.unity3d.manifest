@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 638492593
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 19d4248c08723275cc02c7118619d8b1
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 19d4248c08723275cc02c7118619d8b1
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/GameEffect/All/ShurikenMagic/ParticleMaterials/Lights/falloffLineAdd.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/33fbe6b6c44fe2958f0dc93b90c22065.unity3d

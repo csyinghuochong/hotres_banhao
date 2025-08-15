@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+CRC: 3990343411
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 312aa18d09d584388351520dbe245b69
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: cdffbf2a50eab02917f0413328ad945f
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 312aa18d09d584388351520dbe245b69
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 136
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Tree/Tree_04.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1a2dadbeda5755b80ac3d417fd0cc5a0.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5de30053e40283897855fab475efe824.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/f98647c1e99d54fd6eaef5904c17b38c.unity3d

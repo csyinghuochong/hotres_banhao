@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 3245765865
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8c9784679c4045299f7802985fa26e01
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8c9784679c4045299f7802985fa26e01
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/MonsterModel/Suriyun/Monster Pack Fire/Materials/Gazer/T_Fire_Gazer_A.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/79556c9dce2898219c5ad5680ccfa4bd.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/7ef70646b2b8aef4b653811f8ed7361e.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ffa7a3d5b949cf4acd40081e15f683c5.unity3d

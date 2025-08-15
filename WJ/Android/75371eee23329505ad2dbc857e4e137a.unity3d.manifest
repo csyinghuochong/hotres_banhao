@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 2787193639
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: fb2d1f44be83f13c4e25a0ea1324b72a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: fb2d1f44be83f13c4e25a0ea1324b72a
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/MonsterModel/Animator/70004020.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0649245979143ae5b45006cceda7939f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1794fee726b7159e59c914e94b14f0d4.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/72066a5ada85572890942ac0aeff41a2.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/78405d6495701f63da79e9c021d8a3c6.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ac7e0bec876b135e1d8008d5027171b3.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/caf248c90fed30c2a10194f95594a73c.unity3d

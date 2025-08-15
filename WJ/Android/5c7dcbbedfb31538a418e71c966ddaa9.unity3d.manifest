@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3597606265
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2bbf0c9bf24e52a97ab85a570229da99
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2bbf0c9bf24e52a97ab85a570229da99
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/ARPG Effects/Materials/Sparkles/sparkle_legendary5.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/e59ed6d8ecab85c56bc9ba72443e2d24.unity3d

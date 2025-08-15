@@ -1,0 +1,54 @@
+ManifestFileVersion: 0
+CRC: 1805947137
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 0ef2a1cca1f2c970f57bc0d973384f29
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: fab65123381dc1ece2833c793e0d071c
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 0ef2a1cca1f2c970f57bc0d973384f29
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Effect/SkillEffect/Eff_Skill_RangeChiXu_1.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/2244c733d3d6128c0626f05feea04fdb.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3e2fce675558872fd992d91b010ed1a3.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/7154056e24dac8a9599f2f415fe8db3f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/7c28002a693fa8dc2b3a95d8fe82eccd.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/7cbe2b9d9470dc6e827079fa7eb74b3b.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ce3027bff8b96dd576ecd9d1a3c1fb0f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/cff2c066a6d92493318ea25303dc9302.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/e64813dca5e4f84b68c6220fafdd1848.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/f95e0b86dcc8be0ec43acecea1ff1af6.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/fadc470def3fe1acbdf553ee7bcc7955.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/fd38cbd3d395fba3250c2ffeeece0d2f.unity3d

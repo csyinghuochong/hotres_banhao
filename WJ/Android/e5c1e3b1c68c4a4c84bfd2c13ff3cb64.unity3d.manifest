@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 1612254867
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: c9222fd1f86492b57f68fe388c457e50
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: c9222fd1f86492b57f68fe388c457e50
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/ScenceModel/Hyper Casual Chests/Materials/Chest Material.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/07acde07c754dbf641a7a26c9dea211b.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d

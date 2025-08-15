@@ -1,0 +1,31 @@
+ManifestFileVersion: 0
+CRC: 1374517421
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7d6343a314536654feb84fc2f6fd1d6c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 134b7874faf1e4f485ed3c5a681e862b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7d6343a314536654feb84fc2f6fd1d6c
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Monster/Normal/CRYSTAL.fbx
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/c970bd8e2d0eb635f02dadeeda13dc0a.unity3d

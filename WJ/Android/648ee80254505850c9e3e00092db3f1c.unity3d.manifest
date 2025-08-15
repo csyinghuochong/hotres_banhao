@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 210842824
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 453e6be40832021864f9d8f8bd806bac
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 453e6be40832021864f9d8f8bd806bac
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/GameEffect/All/RFX_Resources/Materials/Light.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/39f121d04605c618fb2159b62bd271f6.unity3d

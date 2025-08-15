@@ -1,0 +1,43 @@
+ManifestFileVersion: 0
+CRC: 1005083688
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 39d7e31c22e8c01536343d39f11ff714
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 52d1cf33f0ddacda9698410fe4959a8b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 39d7e31c22e8c01536343d39f11ff714
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/RoleModelSet/RoleZhanShi/dongzuo/Run.fbx
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0d536a6b4529dc5a383a89524d8c9c65.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0f746d00c56cc65202e08cf2ef28c3ab.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/21a0cd5ddfb48d6fa44d677183c1b97e.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/2d35fd346bf563ab57ed8aa1eed73d42.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/46a8a412bd2a689eb399acedc137289f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5a844e755b09610c40c9d7271bc3fa02.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/60e0769bda4f0b769529fae656fa417f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a40a8db4670af3e77809cba11b68482c.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a643a1898ce00864ab626fb0d0f0b996.unity3d

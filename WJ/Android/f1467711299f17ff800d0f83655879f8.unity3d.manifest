@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 4060618980
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: bcdef1533dd0c8c8908b81bc180978ac
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: bcdef1533dd0c8c8908b81bc180978ac
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect_4/EffectPackage/ArtData/BH/Effect/Animations/E3D-Skill-Blast-Orange1.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ab482992722ca2dc5abb96b81325314f.unity3d

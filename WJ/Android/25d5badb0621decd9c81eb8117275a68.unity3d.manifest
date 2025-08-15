@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+CRC: 2324880207
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 52d359eecd2462ade4ebd358ffa1eb91
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 316162263003d3ca5b3ffec5afe24edf
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 52d359eecd2462ade4ebd358ffa1eb91
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Unit/Parts/2/Hero_toufa.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/294cbba965d5fff35c31e006bb01c715.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/d3f395e1c582b7bf2a2a4240a34b1521.unity3d

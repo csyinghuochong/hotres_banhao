@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 882520236
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 518202c5f8c8e6b1c8216428b11a733e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 518202c5f8c8e6b1c8216428b11a733e
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/3DModel/NPC/NPC_AnDi.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/4c444c270dceaae462b3c6e00a52bf0c.unity3d

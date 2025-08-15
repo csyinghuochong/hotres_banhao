@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3907700447
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 0140ebfb999c1a27d2276446e023c410
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 0140ebfb999c1a27d2276446e023c410
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/StylizedProjectilePack1/materials/decal/decal_explode_glow.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3cf76adc745b1e5b9f1a22dc712d2cb2.unity3d

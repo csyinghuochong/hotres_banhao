@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 1232406200
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 75074dd6fb869d6fb5ba8a5d24fda4b5
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 75074dd6fb869d6fb5ba8a5d24fda4b5
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Monster/Old/Ice/Materials/spider_ice.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/9350445a2e7083cbeff2f2b74461e2ab.unity3d

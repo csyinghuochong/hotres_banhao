@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 712687587
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: c554a94abf6acd8d69638398e6e2d37f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: c554a94abf6acd8d69638398e6e2d37f
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Monster/Old/KuangDong/BianFu_1.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/c0d1cd3922f416016fea0db7659af4c6.unity3d

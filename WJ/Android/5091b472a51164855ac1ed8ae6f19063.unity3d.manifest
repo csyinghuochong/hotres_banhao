@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 1756394626
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e4da4bcc2f5ba662bcd0163555d11617
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e4da4bcc2f5ba662bcd0163555d11617
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Scenes/OldScenes/You Xi/Ye Wai Chang Jing/Material/yewai_shitouwujian.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3c0b9e7390bbab0542f11b945154b339.unity3d

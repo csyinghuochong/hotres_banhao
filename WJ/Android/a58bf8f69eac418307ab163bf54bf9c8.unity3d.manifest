@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 4028806074
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ec056e2fcd831097c7ad7fb4e4379c31
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: a0e5d512d53c80c8fe7582c1b6ea86c0
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ec056e2fcd831097c7ad7fb4e4379c31
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/Warrior/Suriyun/Animations/Animations_v3/AnimSD@IdleB.fbx
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/063b1d375fc60f398487df1d2aefa388.unity3d

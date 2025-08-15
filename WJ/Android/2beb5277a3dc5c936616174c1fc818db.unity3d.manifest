@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 2391833644
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e6c9ff68973c203b051d78ed1f316699
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e6c9ff68973c203b051d78ed1f316699
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/LowPolyFantasyWizard/Animations/Wizard.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/eb46b618f54d9b0c697bdc0d23ed810d.unity3d

@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 2380748605
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: cf6620e948ef83b58432da5885c60f37
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: cf6620e948ef83b58432da5885c60f37
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect_4/EffectPackage/ArtData/BH/Effect/Animations/E3D-Skill-Blade-Orange.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1b115d25f2bdf913972f6c7186dcbb56.unity3d

@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 342186709
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3b8554056330c33d907aa9f745a1a52c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 3b8554056330c33d907aa9f745a1a52c
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Materials/Tx_Building_House2.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/15c66e74f93a5e2f8074e0ad9e97eb44.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/bd0be3b4f82a53e2c28c112f0a8f67ad.unity3d

@@ -1,0 +1,32 @@
+ManifestFileVersion: 0
+CRC: 2876077433
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8399f71202d1c1f1a54de96ed162ec12
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 134b7874faf1e4f485ed3c5a681e862b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8399f71202d1c1f1a54de96ed162ec12
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Unit/JiaYuan/100704.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/93e1cd3c4151ffdaf37fd07f2c63b5ad.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/de9a402acc7089face0c74791195228c.unity3d

@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 2569780595
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 4ae6b1d1beb416d69dd2c532a0aabf86
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 4ae6b1d1beb416d69dd2c532a0aabf86
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Materials/Tx_Bonfire.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/8badf3c6dafa6358da3c14c84d4b3041.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/bd0be3b4f82a53e2c28c112f0a8f67ad.unity3d

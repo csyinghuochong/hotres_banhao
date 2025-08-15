@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 4024789155
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 1da0f1471110135079ed093a25c3d1aa
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 23f18caaf2c491ae9db28b091670d088
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 1da0f1471110135079ed093a25c3d1aa
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 1953259897
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Scenes/OldScenes/100101_1.terrainlayer
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/509ff7904340965f67661ac3b1cc5ee8.unity3d

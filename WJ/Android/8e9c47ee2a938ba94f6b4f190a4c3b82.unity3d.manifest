@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 1883503367
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8329b4b93f972b4af57be8cb3309fe5f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8329b4b93f972b4af57be8cb3309fe5f
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect_4/EffectPackage/ArtData/Materials-E3D/E3D-Moon54-bh4.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/9ebe5add9ed8a8ae2c803092149fc0f0.unity3d

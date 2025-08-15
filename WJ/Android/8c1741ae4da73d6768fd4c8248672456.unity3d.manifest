@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 1752752189
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: fb514830fd51a76ddbd0f8bcdba7929c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: fb514830fd51a76ddbd0f8bcdba7929c
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/ARPG Effects/Materials/Sparkles/sparkle.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/f1770889279080b30fc10df6b8d1514e.unity3d

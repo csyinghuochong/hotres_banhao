@@ -1,0 +1,31 @@
+ManifestFileVersion: 0
+CRC: 2092643798
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 4096afb0acebc7f03b39c9c6682faab9
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 134b7874faf1e4f485ed3c5a681e862b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 4096afb0acebc7f03b39c9c6682faab9
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/3DModel/Scene/Model/YeWai/YeWai_1/model/Fb1_dibiaotaopian01.FBX
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0e3064bdc5ba06cf57edd22a17c41217.unity3d

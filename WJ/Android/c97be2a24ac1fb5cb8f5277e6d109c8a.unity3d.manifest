@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 2727118358
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 09783e4844903cbda5d0589ced574a0d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 09783e4844903cbda5d0589ced574a0d
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResList/Lana Studio/Casual RPG VFX/Materials/Add_03.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/38af00cfd40a329ee394e746c7db8573.unity3d

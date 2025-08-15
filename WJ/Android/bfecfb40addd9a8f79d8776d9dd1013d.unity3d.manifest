@@ -1,0 +1,42 @@
+ManifestFileVersion: 0
+CRC: 1978316214
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: d5fdb7f53a3cc258cb6553b427460879
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 84f471973f1b3a0c50cbdac641a7935d
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: d5fdb7f53a3cc258cb6553b427460879
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: c50a2c66e6f5a1a4388e59c443bf4581, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Effect/SkillEffect/Eff_Skill_GongJianAct_1.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/131ae6ecae2a556c883fe86a4efe4d8a.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/658a21d8736e03cdf0ddef01f39608db.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/8bc679ea33c12fe6409e476fd3ef680a.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/d799e34e11887e3838686726372af69f.unity3d

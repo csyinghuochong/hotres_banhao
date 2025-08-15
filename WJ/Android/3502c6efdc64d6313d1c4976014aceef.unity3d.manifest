@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 1306281212
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e3add0d377d4f2ed5cbacf8f5b35da0d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e3add0d377d4f2ed5cbacf8f5b35da0d
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect/EffectPackage/ArtData/Materials-E3D/E3D-Point112-3.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/cad3ca49621bc735548f04082b6ab680.unity3d

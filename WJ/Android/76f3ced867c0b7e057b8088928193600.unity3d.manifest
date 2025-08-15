@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 2269803332
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6be60fc21b89053f55795fd93a0fe171
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 6be60fc21b89053f55795fd93a0fe171
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/Fantasy upgrade building/building/Materials/building_inn.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/51d19398bdfc224ecc9a03dc110ce9d7.unity3d

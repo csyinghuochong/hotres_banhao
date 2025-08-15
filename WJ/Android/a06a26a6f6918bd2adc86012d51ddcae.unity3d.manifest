@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 731568949
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 069762bb2735084a306355b0780c9545
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 069762bb2735084a306355b0780c9545
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/MonsterModel/Animator/70004011.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1c294eacfa975e015462c5d9ba35bfe2.unity3d

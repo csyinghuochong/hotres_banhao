@@ -1,0 +1,50 @@
+ManifestFileVersion: 0
+CRC: 3347060795
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e47dc72a9e185d12dd94e45d9e0de4a8
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 39211930310317a7ac09e05b862e3a8a
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e47dc72a9e185d12dd94e45d9e0de4a8
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Effect/SkillEffect/Eff_Skill_BaoZha_52.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0826ebfa67c4e9a02e69a37129e637fb.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/2829170bdf0caf1eca2eb544d7568649.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3a40e83471ccf0796a145312e6603e27.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3e9dd99732c47901c924f20607d7c8be.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/562dae8f33fbc8b06f7b1018e2514077.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/6023e10890956c68a4b2f8008fe57281.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/6a13a759c52d05d992a0f07ff6e7d48e.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/72ff92b0db4523cbafffbc14f8b39217.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/c1c41637c675857c64a426a9565b97a6.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/e44ef7eed35582f53b28eb169c79fc75.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ec650a48901987ddb04e5fbdbbb5503d.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/f1467711299f17ff800d0f83655879f8.unity3d

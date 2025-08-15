@@ -1,0 +1,39 @@
+ManifestFileVersion: 0
+CRC: 2429737788
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: c1ebdef04e6eb41f6d586d08e2a92207
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9838d6d81319a57e8e1fe23d674a4563
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: c1ebdef04e6eb41f6d586d08e2a92207
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Effect/SkillEffect/Eff_Skill_BaoZha_40.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0b9b83d8e73e4cb201e68f92d5bee91a.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0bb829f8e120e501ab29d0fb734cae45.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/118b87192ef463a88cdba2f642f04a96.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/46b3cbfc6ec5c212cd6935118209884d.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/559377e064cbf7db78e478d4caa611b6.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ddd31433d506cd0c8bca29ef7e0145c7.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ddf536ac0fb346ee817f20fa9437df1c.unity3d

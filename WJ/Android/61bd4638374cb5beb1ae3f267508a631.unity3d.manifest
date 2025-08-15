@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 77002908
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 98110e1d4f9b192eda1284e0a83a9b0a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 98110e1d4f9b192eda1284e0a83a9b0a
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/GameEffect/All/ShurikenMagic/ParticleMaterials/Arrows/simpleArrowAdd.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/30c1c5ad98773a5b9f33ce083e64363e.unity3d

@@ -1,0 +1,38 @@
+ManifestFileVersion: 0
+CRC: 2609923838
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3da3faadcd1678bb9d1f64bdf79428a8
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 4d9e84513d9c794cdac25309cf37c520
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 3da3faadcd1678bb9d1f64bdf79428a8
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 96
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Effect/SkillEffect/Eff_Skill_Fireball_4a.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/32ae72b2d3b3ab2b1ec7d5a5db78593a.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/44595fdbcb165c4954d8ab8e50478c0f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/754cbfabb6dd8081fec600183161ccf9.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/bbceed3bea0eb05b4d41b6c22fa80f06.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/cfeee76cff5e0274422a4e11e8983dae.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/de8e5139b51fcdac401787fe5ea414dd.unity3d

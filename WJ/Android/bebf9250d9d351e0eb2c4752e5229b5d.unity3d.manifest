@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 2360184694
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 06122dd9514eb1d939baa6fda34e0bd0
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 06122dd9514eb1d939baa6fda34e0bd0
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/ArtResource/Role/RoleAct/Monster_bushoujia_01/bushoujia_buff.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0102470d2937cadb923b18c1cd6f3780.unity3d

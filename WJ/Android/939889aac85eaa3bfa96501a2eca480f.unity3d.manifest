@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 1265337890
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 18c42302f80572aa27f13f43fefda930
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 18c42302f80572aa27f13f43fefda930
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/MonsterModel/Suriyun/Monster Pack Fire/Animations/Fire Pig/Fire_Pig_Animations_Check.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/6f9a0f7cd75e3f7f4bc77c02321686fc.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/8d95d009c8e9e76dc889a4e779ca0489.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a213e7d7ef7f4d3589645f73235db973.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/c2bd3b4e1f1fd6dd99fe117482a3612e.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/fad60dd3b1f792010a2278772eaa77ac.unity3d

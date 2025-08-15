@@ -1,0 +1,32 @@
+ManifestFileVersion: 0
+CRC: 729114108
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7891bf2bb591e8b23b6c1bfc5634d911
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 134b7874faf1e4f485ed3c5a681e862b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7891bf2bb591e8b23b6c1bfc5634d911
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/3DModel/Scene/Building/Tent1_trunk.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/32cef0d9eb543354d1e78c872bbc62e0.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/80d24460a55b8a1635034a70614641f2.unity3d

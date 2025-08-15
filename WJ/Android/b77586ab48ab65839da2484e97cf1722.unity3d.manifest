@@ -1,0 +1,32 @@
+ManifestFileVersion: 0
+CRC: 1156847031
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 69106d1a6c6e8fb8426bf1cb66af35a0
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9e855ff9b7afa26edede589b3e9d5157
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 69106d1a6c6e8fb8426bf1cb66af35a0
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 96
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Effect/SkillEffect/Eff_Skill_Fireball_14.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/32ae72b2d3b3ab2b1ec7d5a5db78593a.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/9ea97a6a41cbb04757aa2bd74003c5b7.unity3d

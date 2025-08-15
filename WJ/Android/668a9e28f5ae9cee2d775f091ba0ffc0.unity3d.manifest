@@ -1,0 +1,31 @@
+ManifestFileVersion: 0
+CRC: 738621000
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7e2b32f936e0ae1be3c7c7ee164b58c1
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 134b7874faf1e4f485ed3c5a681e862b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7e2b32f936e0ae1be3c7c7ee164b58c1
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/xiaozhen/modelPotion_blue.fbx
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/daa9c2acc8923e32d6b7f5ff1358105b.unity3d

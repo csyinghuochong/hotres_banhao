@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 1996783135
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 00df941f98912bfec8a4525f3b5b0f86
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 00df941f98912bfec8a4525f3b5b0f86
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Materials/Tx_flower_yellow.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3b433567a84799d6504e4177cd6ac0bf.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/bd0be3b4f82a53e2c28c112f0a8f67ad.unity3d

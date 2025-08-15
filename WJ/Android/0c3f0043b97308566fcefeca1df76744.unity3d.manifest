@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 2782776053
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6d457aafcd71394157cc2bf568c3dbe6
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 6d457aafcd71394157cc2bf568c3dbe6
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect/EffectPackage/ArtData/Materials-E3D/E3D-Shader36-1.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3f199a2b45b1f8c0d4aeb3cacb8fdfbe.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/7917da4b9c1c0bd1c260ca37a788c1ad.unity3d

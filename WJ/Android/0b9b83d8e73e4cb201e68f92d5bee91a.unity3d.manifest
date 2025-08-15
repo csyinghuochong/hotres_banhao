@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3565549609
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: fc502339c3e9a0089af9211c7c5a60f9
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: fc502339c3e9a0089af9211c7c5a60f9
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/GameEffect/All/RFX_Resources/Materials/Ice_Decal.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/36bcb535f7e6d3ce5409a21cee373901.unity3d

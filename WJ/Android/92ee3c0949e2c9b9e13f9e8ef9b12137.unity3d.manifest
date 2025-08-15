@@ -1,0 +1,31 @@
+ManifestFileVersion: 0
+CRC: 1626063616
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3f543f5dd057f8bc02fae3f328cf1735
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 134b7874faf1e4f485ed3c5a681e862b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 3f543f5dd057f8bc02fae3f328cf1735
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/Skill/Model/Eff_Skill_StoneWall_01.FBX
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/bc431c3f6016b9512cb6ff1f5e771f3a.unity3d

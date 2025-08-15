@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 2962615702
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 566c95606c4de252f82c0af3e87a456e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 566c95606c4de252f82c0af3e87a456e
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/Effect_BeiYong/Effects_02/Effect_Source/Critical
+  Strike/Splash.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ceccbdf25818da162a6ad5b0c0c068d5.unity3d

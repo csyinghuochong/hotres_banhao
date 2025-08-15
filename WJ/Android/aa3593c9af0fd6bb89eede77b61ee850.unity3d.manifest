@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 2266926889
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 64ef51e17c7f5871939abf500529c1c8
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 64ef51e17c7f5871939abf500529c1c8
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect/EffectPackage/ArtData/Materials-E3D/E3D-Ring51-1.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/d7b39c5055e5e09f5761f8c201dffb3e.unity3d

@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 2467986430
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 0126d58d368cff64bec8307f5d5cb83c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 0126d58d368cff64bec8307f5d5cb83c
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/MonsterModel2/Materials/102410_xp_npc_d_256.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/6a0139d9e13b09cf9eadef95157c6a25.unity3d

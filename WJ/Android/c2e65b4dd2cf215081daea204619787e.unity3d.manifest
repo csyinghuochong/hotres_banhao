@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 1805743932
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8786c6603ce6b1b76fea6c7ce2170806
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8786c6603ce6b1b76fea6c7ce2170806
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Other/Materials/environment_common_guaqi_001_03.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/92afc59d59343f8f07c6919123dd1d8c.unity3d

@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 1092313565
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e9b9552b3c83524e39ed374760650549
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e9b9552b3c83524e39ed374760650549
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/GameEffect/All/ShurikenMagic/ParticleMaterials/Smokes/simpleSmoke3.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/cbd45c509deae8d1f2fd40e5c3c7db3d.unity3d

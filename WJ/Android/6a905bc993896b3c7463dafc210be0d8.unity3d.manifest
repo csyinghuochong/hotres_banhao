@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 4017966121
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 25f4e59465b1537863c7dca5a3806b67
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 25f4e59465b1537863c7dca5a3806b67
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/MonsterModel/StylizedMinions/Meshes/Slug/Slug.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/da3529a96f6d4d85e117d14f6d0553fc.unity3d

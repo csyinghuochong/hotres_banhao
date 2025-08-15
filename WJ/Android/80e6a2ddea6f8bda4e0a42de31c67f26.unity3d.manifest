@@ -1,0 +1,20 @@
+ManifestFileVersion: 0
+CRC: 2214944587
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9569362bed729cb62b8f72a4bd03d5b8
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 9569362bed729cb62b8f72a4bd03d5b8
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Config/MonsterConfigCategory.bytes
+Dependencies: []

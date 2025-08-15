@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 356422865
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a02e422f614653bcea1c332eb2176124
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: a02e422f614653bcea1c332eb2176124
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Other/Materials/Tree_leaves.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/609eab88ff6d677b405b8119975ec20a.unity3d

@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 1942674502
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e19e2cb9fe84b5817880363f38942a88
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e19e2cb9fe84b5817880363f38942a88
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Tree/Materials/shrubs_01_mat.002.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/8ea20192135965e7ac872ed842d9531b.unity3d

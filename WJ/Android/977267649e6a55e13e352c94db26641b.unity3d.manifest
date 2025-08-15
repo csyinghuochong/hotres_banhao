@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 1611453178
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 1ffa8c36be4ad3799743f746e5d2f11e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 1ffa8c36be4ad3799743f746e5d2f11e
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/MonsterModel/PetAnimator/1000601.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/2617a5b4d6b72ded7e26ad98ba0219f8.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/52f299edd4c456e9b3f066138be1a873.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/9c55aac2134a6304629247fed31eff17.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/e1dcdb0d1212bd4067b5fafe871be2b3.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/edf1276e336b4a64a6a4fc76202df449.unity3d

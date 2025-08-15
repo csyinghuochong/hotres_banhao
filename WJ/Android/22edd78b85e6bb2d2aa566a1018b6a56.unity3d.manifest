@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 2588680157
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6ddd4037f1d89ccf22a5584fbc0ee793
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 6ddd4037f1d89ccf22a5584fbc0ee793
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Stone/Materials/Esthgraveyard_mul.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1bdd79623159b61700677532bac10425.unity3d

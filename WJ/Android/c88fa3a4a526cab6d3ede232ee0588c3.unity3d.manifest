@@ -1,0 +1,29 @@
+ManifestFileVersion: 0
+CRC: 1792052074
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: cf074f04879c9be28fd82090552d6523
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: e909a5cf013c103d3308c7066952ca69
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: cf074f04879c9be28fd82090552d6523
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 20
+  Script: {instanceID: 0}
+- Class: 84
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/UI/Common/UIModelShow3.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/054de3cfba17c760ec9d1fc67debcb92.unity3d

@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 3645011249
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2de4a5f0b62520c80c0c8b73061d871d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2de4a5f0b62520c80c0c8b73061d871d
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/ArtResource/ArtEffects/Materials/TX_Tanxianjia_wuqi.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/24c0e7be24428650d5ef24b945ddf14b.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5c5d11d0893f88884dc4a618851a504c.unity3d

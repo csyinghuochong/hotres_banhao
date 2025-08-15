@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3848277357
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2ca53ca432af8e4fa3992a3d3e8ce730
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2ca53ca432af8e4fa3992a3d3e8ce730
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/GameEffect/All/ShurikenMagic/ParticleMaterials/Lightning/lightningBeam.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/2da5ce2101d0caa1a0d6ab5530a8ff50.unity3d

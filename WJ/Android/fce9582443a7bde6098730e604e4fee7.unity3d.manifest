@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 3711284051
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 92cd312e39f81028768abf388b5cba86
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 92cd312e39f81028768abf388b5cba86
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/3DModel/Idyllic Fantasy Village/MATERIALS/M_leaves
+  1.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/859a1d74b702b837d29efeb34ec5988f.unity3d

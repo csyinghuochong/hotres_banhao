@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 952847035
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f691623717f6a8e66e8d7207e5747dfa
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f691623717f6a8e66e8d7207e5747dfa
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/GameEffect/All/RFX_Resources/Materials/Flame_Explosion_Add.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a2657484de39f4cbd2b26b3b6d9ee2cb.unity3d

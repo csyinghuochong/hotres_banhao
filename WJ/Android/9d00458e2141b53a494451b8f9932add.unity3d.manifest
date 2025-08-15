@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 2590538632
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b0206ec759cd33ccfe710a82d10c8a48
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b0206ec759cd33ccfe710a82d10c8a48
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/MonsterSet/Toon_RTS/Elves/models/Materials/ELF_WoodElf_Standard_Units.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/6abf8402f61cba33600c9d12ea5dcbcf.unity3d

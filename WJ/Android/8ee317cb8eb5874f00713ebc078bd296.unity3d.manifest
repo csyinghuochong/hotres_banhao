@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 611229458
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7ea89cd1bdf0180ec64dc6c8752005f6
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7ea89cd1bdf0180ec64dc6c8752005f6
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Monster/Old/Lang/Wolk_1.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/fdd1e8fd766b7d01a8c746fb489d5ca8.unity3d

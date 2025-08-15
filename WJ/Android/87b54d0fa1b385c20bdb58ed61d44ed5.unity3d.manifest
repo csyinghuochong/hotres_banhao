@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 1828086147
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: d104a09f39eec6bcf2bc09c8e051127a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: d104a09f39eec6bcf2bc09c8e051127a
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/AnimatorSet/ShiBing_1.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/9b972be56f20f350ecc8f36f391fc8cb.unity3d

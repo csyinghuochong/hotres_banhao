@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 3414521323
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 98c66279754ec6098570b2d7f8b8314d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 98c66279754ec6098570b2d7f8b8314d
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Building/Materials/environment_Building_qiaoliang_003_01.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a390439f2d0e3086133dafd66a6f29c2.unity3d

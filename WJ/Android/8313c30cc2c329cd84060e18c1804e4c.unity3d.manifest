@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 198014356
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e6673576b61544cc8762c225fe4595ac
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: e6673576b61544cc8762c225fe4595ac
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Monster/Old/KuangDong/LaoShu_1.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/896d940126f687fb2167adb5846a0879.unity3d

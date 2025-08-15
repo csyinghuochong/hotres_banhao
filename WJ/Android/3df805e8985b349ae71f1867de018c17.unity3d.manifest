@@ -1,0 +1,29 @@
+ManifestFileVersion: 0
+CRC: 1595313046
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 598bbfa1c6c8d8d3dbf6905d1c013c04
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 598bbfa1c6c8d8d3dbf6905d1c013c04
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect/EScene/XWX-Effect-Dev/MaterialSample/E3D-Distort-Point17.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/05c54fb1b12167b8cb8aeb1f230730e3.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/219fecbf3788270a782912f2d1671bd0.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/51ccae9651720d92256e99bf592f715f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/edaaf08e8beb3d9d20de8a608d167ea3.unity3d

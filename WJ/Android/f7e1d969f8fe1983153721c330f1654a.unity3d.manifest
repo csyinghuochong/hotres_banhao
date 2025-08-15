@@ -1,0 +1,32 @@
+ManifestFileVersion: 0
+CRC: 3279869785
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 1fbe8ffd80b1eea33b11ebbbe59aa4a4
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: ce1fc08df2f758d6d856448290aaf38c
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 1fbe8ffd80b1eea33b11ebbbe59aa4a4
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Effect/SkillEffect/Eff_Skill_ShouLieChiXu.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0afd4435ea5759b54307de7b12dda8b6.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/43946489ac5ad622b28773fe2cdec63f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a77ec3f64d1834fbd820381be15d4e6f.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/fd2c3da38db74020665a52bb4699ac80.unity3d

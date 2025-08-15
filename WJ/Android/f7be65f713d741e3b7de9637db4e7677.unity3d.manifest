@@ -1,0 +1,35 @@
+ManifestFileVersion: 0
+CRC: 2857083856
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 5c9aef34978e0e95df953d1557c45603
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 22c7f70bd3e2de7057decfa752510fd2
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 5c9aef34978e0e95df953d1557c45603
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Effect/SkillHitEffect/Eff_Hit_Fire_5.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3929f0a1bcccecf4d28d942df676e8ae.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5cd8627c076452ed9f454520d15c50db.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a19cb6f6aab34a7d51bdfcd71b090a34.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/d0d5ed6974db34e690fa4e7dacb1cc5c.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/e1c99aeb8952881ba5a8f7e40dea3a6b.unity3d

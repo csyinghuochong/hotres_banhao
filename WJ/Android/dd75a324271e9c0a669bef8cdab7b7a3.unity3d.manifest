@@ -1,0 +1,32 @@
+ManifestFileVersion: 0
+CRC: 1925281035
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ef5a50ba61c7a574a96307fddb8e8488
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 134b7874faf1e4f485ed3c5a681e862b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ef5a50ba61c7a574a96307fddb8e8488
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/3DModel/Scene/Model/YeWai/YeWai_1/prefab/FB1_huaban_006.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/47f22b34c0f4f811f2c0acaa962d3d72.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/c79a46607391b8b3197186b702d4f780.unity3d

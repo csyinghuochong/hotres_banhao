@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 457528039
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 464f3135a3e35c0e5ea40f5920586542
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 464f3135a3e35c0e5ea40f5920586542
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/ArtResource/ArtEffects/Materials/lizi_00016.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/843fa6b25fb033e6c677b412ff6c7d31.unity3d

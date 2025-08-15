@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+CRC: 1975334933
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f7e759e2c9842edd27a85f5858777691
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 316162263003d3ca5b3ffec5afe24edf
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f7e759e2c9842edd27a85f5858777691
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Unit/Parts/3/Hero_yanjing.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/566e8bf1cb481abbb0671dcd4f713df4.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/656f4d05a9654ad1134a2aa96120ff64.unity3d

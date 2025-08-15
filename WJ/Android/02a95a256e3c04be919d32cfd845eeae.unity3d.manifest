@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 2727404377
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: db57effc4046f59757d285efff9d0f37
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: db57effc4046f59757d285efff9d0f37
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/ArtResource/ArtEffects/Materials/TJTX_Textures_0109.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/78082ddb2d658e3b132c7e5e4de87d9e.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/f9e2705c3b5212b3436eb34e1adcfc72.unity3d

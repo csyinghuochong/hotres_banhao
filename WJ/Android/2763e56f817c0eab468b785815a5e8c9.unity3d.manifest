@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 1138008434
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ecd23ddc5d93755c1db10b626145bebb
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ecd23ddc5d93755c1db10b626145bebb
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/BossAnimator/ShuYaoBoss.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a0c305f5fc977fe1607acb744b1f5012.unity3d

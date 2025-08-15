@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 2262298561
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8c31e933117804d4c0f517cfef908079
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8c31e933117804d4c0f517cfef908079
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Stone/Materials/E_esther_grass_01.001.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/39486820370bc4bd9d0c3376e735e9ad.unity3d

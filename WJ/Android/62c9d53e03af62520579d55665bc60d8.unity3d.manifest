@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 1412215434
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a75317dffef1fb175c7bfc52da153419
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: a75317dffef1fb175c7bfc52da153419
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/ArtResource/ArtEffects/Materials/TX_xunhuanguang_00074.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/966fcc8b1642e1e6c76c936ad3f7082e.unity3d

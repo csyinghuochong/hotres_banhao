@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 2354077284
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6768cd9abcf6e65e79c9064a6cae7e8b
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 6768cd9abcf6e65e79c9064a6cae7e8b
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/3DModel/Scene/Other/Prefate/tent_stump.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/64b02f0fd6c94107e09601ca6a5977ba.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/d9032b7781da333920201cf1ec029163.unity3d

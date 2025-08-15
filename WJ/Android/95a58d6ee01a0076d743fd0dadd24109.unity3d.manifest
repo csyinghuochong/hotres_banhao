@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 883968079
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2693a113743dca5020f5b76bfd0b7e88
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2693a113743dca5020f5b76bfd0b7e88
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/FarmCrops/Materials/M_Onion_01.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/35b2628d68fa4cb0d2b36139864c527a.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/57b9458a3f50ce2e62c588294380c1d8.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/c252e4b7356cdd65e349e3b7c9105d56.unity3d

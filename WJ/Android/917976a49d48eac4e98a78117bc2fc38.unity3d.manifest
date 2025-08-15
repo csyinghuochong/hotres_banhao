@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 1706050472
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: eb427024cb9607a85224e77a3a58af59
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: eb427024cb9607a85224e77a3a58af59
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/3DModel/Scene/ZhuCheng/objectB/scene/skybox/Materials/skybox_yun_00.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/caf61334d9b1596d21c86eceee5f9ce8.unity3d

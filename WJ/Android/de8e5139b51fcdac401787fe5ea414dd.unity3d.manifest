@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+CRC: 422343538
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2874a8e6a6fb60ef378e1e8eb072088f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2874a8e6a6fb60ef378e1e8eb072088f
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/GabrielAguiarProductions/Unique_Projectiles_Volume_1/Materials/Mobile/Projectile_Comet_ABScroll_Mobile.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/351c5015b248c929352575691af33897.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/3722f5b25a6b864ac0f12337884ca093.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/613311d53ab353c42b0d25e3b695cd1e.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/9aa60b4e4b29a3a4e97d52a68f5fa8f7.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ddb5a7d28c3dee34b832a6f0087d5d79.unity3d

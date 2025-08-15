@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 395603807
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: bbc05e441a13a0c9eff5ba20ed27e0e6
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: bbc05e441a13a0c9eff5ba20ed27e0e6
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/3DModel/WeaponModel/Materials/MegaPack01.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/f307d21beb124cc42e3addf08d037c5d.unity3d

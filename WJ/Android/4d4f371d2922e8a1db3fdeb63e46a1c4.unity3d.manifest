@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 1496047232
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 88241d246424d15d184be9e214ff5905
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 88241d246424d15d184be9e214ff5905
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect2/EffectPackage/ArtData/B1/Effect/Animations/E3D-Buff-Continuous-Orange2.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/39a6af962d8fa3175fb5f76dbf354552.unity3d

@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3235538259
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: af29021bb4a42cdd779ea56273b65fe6
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: af29021bb4a42cdd779ea56273b65fe6
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResList/Lana Studio/Casual RPG VFX/Materials/AB_offset05.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/42f8ef1671d4fb716fd127a2f3518f00.unity3d

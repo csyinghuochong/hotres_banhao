@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 860100885
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 72c874950daa7d18c3f705f7d6587a0d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 72c874950daa7d18c3f705f7d6587a0d
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Media/Character/Model/Materials/ju_du_zhu_001_ty.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/07273951be0ddea5720b403b42f3f7ad.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d

@@ -1,0 +1,37 @@
+ManifestFileVersion: 0
+CRC: 3287403456
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9425d1376add897eecc341157089871d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: c70fee3bf600889375a40231eb5cd47d
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 9425d1376add897eecc341157089871d
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Unit/Monster/80004001.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5c379eecfbda040472909c7d7fbbf218.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/9ac5b0909f935be81065def6fc539bf7.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/b6f316118abb5d24d364cc2ebf803609.unity3d

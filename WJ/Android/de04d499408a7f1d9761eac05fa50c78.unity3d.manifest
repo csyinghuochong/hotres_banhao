@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3963003848
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: d6501a727f200a6dd2d0d2376b209dbd
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: d6501a727f200a6dd2d0d2376b209dbd
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/Skill/Material/Eff_Skill_HuoChong_02.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/14d4a3fd4d6e94badc06ab6cd22d59cb.unity3d

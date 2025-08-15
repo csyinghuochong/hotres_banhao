@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+CRC: 1049939463
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 65d1240a4402e2c65cf2f6bcfe4c1053
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 65d1240a4402e2c65cf2f6bcfe4c1053
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/FarmCrops/Materials/M_TomatoLeaf_01.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/4e97c1f0203d06c64116b99c7e1642c2.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5b5ce51b6e901376ce6f4c3be97e1663.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/822cbd9a9a68e53023063952f7c8d1b2.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/cea036e327489d214be9db18906524ad.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/fc7bf74c0ad8cd52c7ba606f00b48c86.unity3d

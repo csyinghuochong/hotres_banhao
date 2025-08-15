@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 3452498756
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b316506541f6fe3199376847e9c677e1
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b316506541f6fe3199376847e9c677e1
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect/EffectPackage/ArtData/B1/Effect/Animations/E3D-Spell-Vertical-Orange2.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0657c8bebee534a0a2408ebbde83abc1.unity3d

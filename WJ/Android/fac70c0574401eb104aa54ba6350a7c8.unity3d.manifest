@@ -1,0 +1,31 @@
+ManifestFileVersion: 0
+CRC: 177017650
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: cb06d13a1f64e803e0a52d19c7994205
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 134b7874faf1e4f485ed3c5a681e862b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: cb06d13a1f64e803e0a52d19c7994205
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/3DModel/ScenceItem/BaoXiang_1/modelChest.fbx
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5859862143a5aced1c5c631c7e321587.unity3d

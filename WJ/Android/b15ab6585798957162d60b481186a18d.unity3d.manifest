@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 1789558758
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 4b659567336abf80614585613921aae6
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 4b659567336abf80614585613921aae6
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect2/EffectPackage/ArtData/B1/Effect/Animations/E3D-Spell-Cure-Green2.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/59bad42a7874207aa22cda7f99cc9250.unity3d

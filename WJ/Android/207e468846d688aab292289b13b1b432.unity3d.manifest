@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 424165123
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 9379d0ff50c585b3079e22e2c2801fdf
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 9379d0ff50c585b3079e22e2c2801fdf
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Effect/Old/GameEffect/All/RFX_Resources/Materials/Electric_Splat_Hit_Add.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/4c1da058a606c3a3d1fa7d6e93dc3214.unity3d

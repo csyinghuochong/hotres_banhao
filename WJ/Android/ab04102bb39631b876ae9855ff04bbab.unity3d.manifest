@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+CRC: 3168287258
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8a435d24e4194755f872f92aa427980e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 316162263003d3ca5b3ffec5afe24edf
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 8a435d24e4194755f872f92aa427980e
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Unit/Parts/Fashion/zhanshi_101_yanjing.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/36ab60de7e6f866c65e6f7ad6a2d5256.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/d3f395e1c582b7bf2a2a4240a34b1521.unity3d

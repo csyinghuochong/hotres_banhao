@@ -1,0 +1,30 @@
+ManifestFileVersion: 0
+CRC: 3800580356
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7183103d4f4e2ed42c42269bd8ce1ee6
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 316162263003d3ca5b3ffec5afe24edf
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7183103d4f4e2ed42c42269bd8ce1ee6
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Unit/Parts/2/Hero_meimao.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/36ab60de7e6f866c65e6f7ad6a2d5256.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/d3f395e1c582b7bf2a2a4240a34b1521.unity3d

@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 642565071
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 871205bd6404420a836b45e2c9f0a82a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 871205bd6404420a836b45e2c9f0a82a
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect_4/EffectPackage/ArtData/SkillEditor/E3D-Strong-Distort-Spread-Blue.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/fc49932b4e367448d559381a1250e58a.unity3d

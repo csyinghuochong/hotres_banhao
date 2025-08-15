@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 602919356
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 2b3cbbc472f55f6ac2ee43bf78a73c2b
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 2b3cbbc472f55f6ac2ee43bf78a73c2b
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Materials/Mat_LineRender2.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/fe836c0944cfd1163ca55a98877ed5ce.unity3d

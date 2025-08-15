@@ -1,0 +1,27 @@
+ManifestFileVersion: 0
+CRC: 1160442168
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b5dec806bc289aba82e77b3c4422c5e9
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b5dec806bc289aba82e77b3c4422c5e9
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/ArtResource/ArtEffects/Materials/TX_wuti_yanshi_001.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/21ab770f5291b1281b2450c411d78b68.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/8c83b2e06a6bab7444f17aee4490465e.unity3d

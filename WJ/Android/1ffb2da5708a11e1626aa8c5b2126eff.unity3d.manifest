@@ -1,0 +1,31 @@
+ManifestFileVersion: 0
+CRC: 3170095071
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 55a86fc7b53c8ae4d46c2454dcf40fbd
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 134b7874faf1e4f485ed3c5a681e862b
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 55a86fc7b53c8ae4d46c2454dcf40fbd
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Stone/Stair_el3.fbx
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ce6d524b9dcb68854735d4240de20261.unity3d

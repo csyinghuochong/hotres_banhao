@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 967276403
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: d83daa4f187f28c589c40f42b301b5cc
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: d83daa4f187f28c589c40f42b301b5cc
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/BossAnimator/ZhuBoss.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/199665dd55620ba5d5729ff2777ea408.unity3d

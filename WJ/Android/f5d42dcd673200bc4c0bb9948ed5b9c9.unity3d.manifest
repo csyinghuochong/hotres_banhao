@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 3917322373
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: da53a82fe141005f43e49892a867da8d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: da53a82fe141005f43e49892a867da8d
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/ArtResource/ArtEffects/Animator/Common_FB_chuansongdian/Plane001.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/33747cb0c29c91555f80d816ce27528a.unity3d

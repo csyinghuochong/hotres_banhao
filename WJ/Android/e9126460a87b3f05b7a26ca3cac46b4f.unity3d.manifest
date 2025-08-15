@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 3894716767
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a7bc0d0b61df4f8422e199d8c553bf24
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: a7bc0d0b61df4f8422e199d8c553bf24
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/SkillBaseAct/ErbGameArt/Sword slash FX/Materials/Flash21bcg.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/6b0557ab875d9fd46738c01d16bad409.unity3d

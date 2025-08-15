@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 4264063334
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: cf015732c83e8a977b1965f6d99026de
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: cf015732c83e8a977b1965f6d99026de
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/House/Materials/_shop_cloth_01_shadow.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/748071fa79e8d2ab2720e1d0e264f2c2.unity3d

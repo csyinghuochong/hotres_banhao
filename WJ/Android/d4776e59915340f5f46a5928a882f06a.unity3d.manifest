@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3529099456
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: cfba8135018ec7f8506ed616b28132e2
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: cfba8135018ec7f8506ed616b28132e2
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Effect/EffectResSet/Effect_4/EffectPackage/ArtData/Materials-E3D/E3D-Point108-bh1.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/d1049d9c711725d5c090a4de304fdab5.unity3d

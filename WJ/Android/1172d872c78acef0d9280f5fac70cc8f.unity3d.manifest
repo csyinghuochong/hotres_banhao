@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3678821738
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 6ba4661e1b82f436b9f653aa15059905
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 6ba4661e1b82f436b9f653aa15059905
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Stone/Materials/Esthgr_grass_dead_mat.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/39486820370bc4bd9d0c3376e735e9ad.unity3d

@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 1922349817
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 57397a8c83203ee8aab26cfa654d4f4f
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 57397a8c83203ee8aab26cfa654d4f4f
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Res/Models/MonsterModel/ZhangJie_5/HuoZhiZhu/ZhiZhu_1.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/96f429cc60650a8a185f9085a2429397.unity3d

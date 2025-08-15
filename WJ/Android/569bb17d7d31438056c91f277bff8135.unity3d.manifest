@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 2226165096
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b2256495b88f0b923c0ee2c301ccf7ef
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b2256495b88f0b923c0ee2c301ccf7ef
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/ArtResource/ArtEffects/Animator/Tanxianjia_Atk_Attack_4/wuqi.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/a2dc647b8024a90720218cebe46130cf.unity3d

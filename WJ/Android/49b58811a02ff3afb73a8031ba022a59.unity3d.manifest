@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 3629664332
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: cd5fe6d47117ed91b763b151d9f8708a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: cd5fe6d47117ed91b763b151d9f8708a
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Scenes/texiao/Materials/Glow_1.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/9fd1102b83f135cee3f81e4b023085b2.unity3d

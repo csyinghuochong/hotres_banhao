@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+CRC: 2645132045
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: c7fe4482640f1a88fc221884db4f66ae
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 147058da82bee871bbce28e472030442
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: c7fe4482640f1a88fc221884db4f66ae
+HashAppended: 0
+ClassTypes:
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Monster/Old/Ice/BingZhiZhu.controller
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/058bd0192b323cfe329e70b7626dde98.unity3d

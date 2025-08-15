@@ -1,0 +1,44 @@
+ManifestFileVersion: 0
+CRC: 715749199
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 70eaa06a4093fcabdb342d7aa0664c42
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5d1d0993daa8a4f673b21ff8e7569e72
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 70eaa06a4093fcabdb342d7aa0664c42
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 137
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Bundles/Unit/Npc/20001011.prefab
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/4c444c270dceaae462b3c6e00a52bf0c.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5c379eecfbda040472909c7d7fbbf218.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/77681097e05166c712096cdbc8da0326.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/f0161dbd41b2af44f10fa2d66f3b699d.unity3d

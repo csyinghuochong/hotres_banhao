@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 2559650211
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 18dce397e20e82bfcf95fbd9ab45707b
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 18dce397e20e82bfcf95fbd9ab45707b
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/House/Materials/cit_shop_booth_01_mat.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/eb1084189217de8d63f949ea5bba3fbd.unity3d

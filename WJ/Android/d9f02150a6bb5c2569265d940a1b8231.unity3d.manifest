@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 1967503768
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ee4aa81bc954d016309e1eba96b4ec98
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: ee4aa81bc954d016309e1eba96b4ec98
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/OldResources/TerrainTexture/Materials/Haishui.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/65bb312ce5fbef9847e912b676c908f8.unity3d

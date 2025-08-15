@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 3918778377
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 111cdfec9de29f0e6329cb85ca745435
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 111cdfec9de29f0e6329cb85ca745435
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/House/Materials/ci_shop_pillar_01.001.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/75e03e8ae297fa46dd54983a1b027d3d.unity3d

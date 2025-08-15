@@ -1,0 +1,26 @@
+ManifestFileVersion: 0
+CRC: 3510012666
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7b8ba1079b9cd1a1dc62dd51492f2c84
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7b8ba1079b9cd1a1dc62dd51492f2c84
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/Editor Default Resources/Building/Old/Other/Materials/ba_bandit_rope_01_mat.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/1aa355706e1767666124331a716c7890.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/ff53c6a6e3447e17695709cbffca1323.unity3d

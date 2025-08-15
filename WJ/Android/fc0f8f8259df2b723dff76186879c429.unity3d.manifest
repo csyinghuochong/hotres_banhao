@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 1878496029
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: b495c8e3eec7ea10a7ecf76849cd7c51
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: b495c8e3eec7ea10a7ecf76849cd7c51
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/GameDemo/RFX_Resources/RFX_Buff/Materials/LensFlare_Light01.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/49bf7fe35942f2983b6555caa54c5bba.unity3d

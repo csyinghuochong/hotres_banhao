@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 768069718
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 80cbc14a715bdd27621c8a2d788a9345
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b30fce1a9ad74efb72be6c308c56e365
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 80cbc14a715bdd27621c8a2d788a9345
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Mono/ThirdRes/GUI Pro Kit Fantasy RPG/Particles/Materials/fx_glow2.mat
+Dependencies:
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/b37c2a6a93bccaa6af5a54a7e1ad0e11.unity3d
