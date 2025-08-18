@@ -1,15 +1,15 @@
 ManifestFileVersion: 0
-CRC: 1304388202
+CRC: 3309810858
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: c045bfbdbc85acbd57bc43c76eef4df8
+    Hash: deed934ac231b63922b4cd5008775bc4
   TypeTreeHash:
     serializedVersion: 2
     Hash: 3a02ddc14d07c107ec909af2dc098af2
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: c045bfbdbc85acbd57bc43c76eef4df8
+    Hash: deed934ac231b63922b4cd5008775bc4
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -47,8 +47,8 @@ Assets:
 - Assets/Bundles/Unit/Player/Hero_5.prefab
 Dependencies:
 - G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/0458fc11ee74a17380284b0c46fbc14a.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/08fe0097f28966aee502e0d7402d381b.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5231d2c9c63e2fce9aca92e9cb9e2577.unity3d
 - G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/5c379eecfbda040472909c7d7fbbf218.unity3d
-- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/6d98b66c0849d225b4cd46a1a855481b.unity3d
 - G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/7ca84aa87bf4f5ab6b8baea5940734e4.unity3d
-- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/88e45ad6573477493e605b5493e176fc.unity3d
-- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/985b9df7c70da377dcf292cc734a4421.unity3d
+- G:/GitWeiJingBanHao/Unity/../Release/DLCBanHao/WJ/Android/b1a74dc6112326dc8de24dc2462570d5.unity3d
